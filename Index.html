@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday Ishika 💗</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-light: #ffe6f2;
+      --bg-lighter: #fff2fa;
+      --pink: #ff6fa9;
+      --soft-pink: #ff9ecb;
+      --hot-pink: #ff4f9a;
+      --text-main: #4b2342;
+      --text-soft: #6a305a;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top, #ffeefd 0%, #ffe6f2 40%, #ffd0ea 100%);
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    main {
+      width: 100%;
+      max-width: 900px;
+      padding: 1.5rem 1.2rem 2.5rem;
+    }
+
+    @media (min-width: 768px) {
+      main {
+        padding: 2.5rem 1.5rem 3rem;
+      }
+    }
+
+    /* Simple floating hearts in background */
+    .heart {
+      position: fixed;
+      width: 14px;
+      height: 14px;
+      background: linear-gradient(135deg, #ff6fa9, #ff9ecb);
+      transform: rotate(45deg);
+      opacity: 0.7;
+      border-radius: 4px;
+      top: 100%;
+      z-index: 0;
+      pointer-events: none;
+      animation: floatUp 9s linear infinite;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      background: inherit;
+      border-radius: 50%;
+      top: -7px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: -7px;
+      top: 0;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(45deg);
+        opacity: 0.9;
+      }
+      100% {
+        transform: translateY(-120vh) rotate(45deg);
+        opacity: 0;
+      }
+    }
+
+    /* Card */
+    .card {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 24px;
+      box-shadow: 0 14px 40px rgba(255, 105, 180, 0.25);
+      padding: 2rem 1.5rem;
+      border: 1px solid rgba(255, 153, 204, 0.6);
+    }
+
+    @media (min-width: 768px) {
+      .card {
+        padding: 2.4rem 2.2rem;
+      }
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      background: #ffe2f5;
+      color: var(--text-soft);
+      border: 1px solid #ffc4e7;
+    }
+
+    .tag span.icon {
+      font-size: 1rem;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      margin-top: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-title {
+      font-family: "Great Vibes", cursive;
+      font-size: 2.6rem;
+      color: var(--hot-pink);
+      margin-top: 0.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .hero-name {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-name span {
+      color: var(--pink);
+    }
+
+    .hero-sub {
+      font-size: 0.92rem;
+      color: var(--text-soft);
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .hero-sub strong {
+      color: var(--hot-pink);
+    }
+
+    .hero-badge {
+      font-size: 0.85rem;
+      margin-top: 0.7rem;
+      color: var(--text-soft);
+    }
+
+    .hero-badge span {
+      color: var(--pink);
+      font-weight: 600;
+    }
+
+    .btn-row {
+      margin-top: 1rem;
+      display: flex;
+      gap: 0.8rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 0.7rem 1.6rem;
+      border: none;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(120deg, #ff6fa9, #ffb7df);
+      color: #4b1438;
+      box-shadow: 0 10px 26px rgba(255, 105, 180, 0.55);
+    }
+
+    .btn-soft {
+      background: #ffe5f5;
+      color: var(--text-soft);
+      border: 1px solid #ffbfdc;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 30px rgba(255, 105, 180, 0.5);
+    }
+
+    .btn span.sparkle {
+      font-size: 1.1rem;
+    }
+
+    /* Typewriter */
+    .typewriter-wrapper {
+      margin-top: 1.4rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .typewriter {
+      font-size: 0.95rem;
+      color: var(--hot-pink);
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 2px solid var(--hot-pink);
+      width: 0;
+      animation: typing 6s steps(40, end) infinite, blink 0.8s step-end infinite;
+    }
+
+    @keyframes typing {
+      0% {
+        width: 0;
+      }
+      40% {
+        width: 100%;
+      }
+      60% {
+        width: 100%;
+      }
+      100% {
+        width: 0;
+      }
+    }
+
+    @keyframes blink {
+      0%, 50% {
+        border-color: var(--hot-pink);
+      }
+      50.01%, 100% {
+        border-color: transparent;
+      }
+    }
+
+    /* Sections */
+    .section-title {
+      font-size: 1.3rem;
+      margin-bottom: 0.4rem;
+      text-align: center;
+      margin-top: 1.2rem;
+      color: var(--text-main);
+    }
+
+    .section-sub {
+      font-size: 0.86rem;
+      text-align: center;
+      color: var(--text-soft);
+      margin-bottom: 1.2rem;
+    }
+
+    .two-column {
+      display: grid;
+      gap: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .two-column {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .box {
+      background: var(--bg-lighter);
+      border-radius: 18px;
+      padding: 1.2rem 1rem;
+      border: 1px solid #ffd3ec;
+    }
+
+    .box-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--pink);
+      margin-bottom: 0.6rem;
+    }
+
+    .shayari-line {
+      font-size: 0.92rem;
+      margin-bottom: 0.35rem;
+      color: var(--text-main);
+    }
+
+    .shayari-line span {
+      color: var(--hot-pink);
+      font-weight: 600;
+    }
+
+    .message-text {
+      font-size: 0.88rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-soft);
+    }
+
+    .message-highlight {
+      font-size: 0.9rem;
+      margin-top: 0.3rem;
+      color: var(--hot-pink);
+      font-weight: 600;
+    }
+
+    /* Wish bubble */
+    .wish-bubble {
+      background: #ffe9f7;
+      border-radius: 20px;
+      padding: 1.3rem 1.1rem;
+      border: 1px solid #ffc2e3;
+      margin-bottom: 1.4rem;
+      font-size: 0.9rem;
+      color: var(--text-soft);
+    }
+
+    .wish-sign {
+      margin-top: 0.6rem;
+      font-size: 0.86rem;
+      color: var(--hot-pink);
+      font-weight: 600;
+    }
+
+    /* Fake note */
+    .note-box {
+      background: var(--bg-lighter);
+      border-radius: 18px;
+      padding: 1.1rem 1rem;
+      border: 1px solid #ffd3ec;
+      font-size: 0.84rem;
+      color: var(--text-soft);
+    }
+
+    .note-box label {
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 80px;
+      border-radius: 14px;
+      border: 1px solid #ffc4e4;
+      padding: 0.6rem 0.7rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      outline: none;
+      color: var(--text-main);
+      background: #fffafc;
+      resize: none;
+    }
+
+    textarea::placeholder {
+      color: #c589b2;
+    }
+
+    .mini-note {
+      margin-top: 0.5rem;
+      font-size: 0.78rem;
+      color: #a05b87;
+    }
+
+    /* Final */
+    .final {
+      text-align: center;
+      margin-top: 1.8rem;
+    }
+
+    .final-title {
+      font-family: "Great Vibes", cursive;
+      font-size: 2rem;
+      color: var(--hot-pink);
+      margin-bottom: 0.4rem;
+    }
+
+    .final-line {
+      font-size: 0.9rem;
+      color: var(--text-soft);
+      margin-bottom: 0.3rem;
+    }
+
+    .emoji-row {
+      margin-top: 1rem;
+      font-size: 1.4rem;
+    }
+
+    footer {
+      margin-top: 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.75rem;
+      color: #a15886;
+      text-align: center;
+      z-index: 2;
+    }
+
+    footer span {
+      color: var(--hot-pink);
+      font-weight: 600;
+    }
+
+    /* Confetti */
+    .confetti {
+      position: fixed;
+      width: 7px;
+      height: 12px;
+      background: linear-gradient(180deg, #ff6fa9, #ffb7df);
+      top: -20px;
+      border-radius: 3px;
+      z-index: 999;
+      animation: confettiFall 2.4s linear forwards;
+      pointer-events: none;
+    }
+
+    @keyframes confettiFall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hearts by JS -->
+  <main>
+    <div class="card">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="tag">
+          <span class="icon">🎂</span>
+          <span>Happy Birthday Ishika</span>
+        </div>
+
+        <h1 class="hero-title">Happy Birthday, Ishika 💗</h1>
+        <h2 class="hero-name">For my <span>Bestii Ishu</span> 🌸</h2>
+
+        <p class="hero-sub">
+          Aaj ka din sirf aur sirf <strong>tumhare naam</strong>.  
+          Thank you for being my comfort, my chaos and my favourite person to text. 💫
+        </p>
+
+        <div class="btn-row">
+          <button class="btn btn-primary" id="confettiBtn">
+            <span class="sparkle">✨</span> Celebrate Ishu
+          </button>
+          <button class="btn btn-soft" onclick="scrollToMessage()">
+            Read my message 💌
+          </button>
+        </div>
+
+        <p class="hero-badge">
+          From <span>me</span> to the one person I never wanna lose. 🫶
+        </p>
+
+        <div class="typewriter-wrapper">
+          <div class="typewriter" id="typewriter">
+            Happy Birthday Ishu, you’ll always be my favourite notification. 💕
+          </div>
+        </div>
+      </div>
+
+      <!-- SHAYARI + MESSAGE -->
+      <h3 class="section-title">Shayari + Personal Note</h3>
+      <p class="section-sub">Jo chats me nahi bol paaya, woh sab yaha likh diya hai. 🩷</p>
+
+      <div class="two-column" id="messageSection">
+        <!-- Shayari -->
+        <div class="box">
+          <div class="box-label">Romantic Shayari for Ishu 💕</div>
+          <p class="shayari-line">
+            Teri <span>muskaan</span> se hi roshan ho jaata hai din mera,
+          </p>
+          <p class="shayari-line">
+            Tu rooth jaaye to <span>dil</span> bhi lagta hai thoda adhoora sa zara...
+          </p>
+          <p class="shayari-line">
+            Kismat ne di hai mujhe ye <span>cute si pareshani</span>,
+          </p>
+          <p class="shayari-line">
+            jiska naam hai <span>Ishika</span>, meri jaan, meri <span>sabse pyari kahani</span>. 💗
+          </p>
+
+          <br />
+
+          <p class="shayari-line">
+            Dua hai <span>Rab se</span> ki har wish teri poori ho jaaye,
+          </p>
+          <p class="shayari-line">
+            jitna tu khud ko samajhti hai, usse <span>hazaar guna zyada</span> special tu dikh jaaye. ✨
+          </p>
+          <p class="shayari-line">
+            Tere bina sab kuch thoda <span>feeka</span>, thoda slow lagta hai,
+          </p>
+          <p class="shayari-line">
+            tu hi to reason hai ki dil me aaj bhi <span>hope</span> aur <span>glow</span> rehta hai. 🌸
+          </p>
+        </div>
+
+        <!-- Message -->
+        <div class="box">
+          <div class="box-label">From me to you 🫶</div>
+          <p class="message-text">
+            Dear Ishika,  
+            Tu sirf "Bestii" nahi, tu wo insan hai jiske saamne main apna sabse real version reh sakta hoon.
+          </p>
+          <p class="message-text">
+            Kabhi tu over-cute, kabhi thodi si irritate karne wali, kabhi emotional, kabhi full filmy...
+            but honestly, mujhe tera har version pasand hai. 🌷
+          </p>
+          <p class="message-text">
+            Agar kabhi tujhe lage ki tu akeli hai, ya koi nahi samajh raha,
+            ya duniya thodi zyada heavy ho gayi hai,  
+            bas yaad rakh: ek idiot sa banda hamesha tere side me hai – main. 🙂
+          </p>
+          <p class="message-highlight">
+            Tu mistake nahi, tu meri life ka sabse cute upgrade hai. 💗
+          </p>
+        </div>
+      </div>
+
+      <!-- BIG WISH -->
+      <h3 class="section-title">One Big Birthday Wish</h3>
+      <p class="section-sub">Is saal ke liye ek simple wish, par bohot strong feeling ke saath. 🎀</p>
+
+      <div class="wish-bubble">
+        <p>
+          I don’t just wish you "Happy Birthday".  
+          I wish you a year full of peace, soft hugs, genuine people and pure happiness –
+          jaisi tum deserve karti ho.
+        </p>
+        <p>
+          Jo jo cheezein tum chhup kar dil me maangti ho,  
+          un sab ke liye bhi aaj main quietly pray kar raha hoon.
+        </p>
+        <p>
+          I hope tumhe kabhi bhi apni value prove nahi karni pade,
+          log khud dekhein ki tum kitni pure, kitni soft aur kitni beautiful soul ho. 🥺
+        </p>
+        <p class="wish-sign">
+          — From the one who cares about you way more than he shows 🖤
+        </p>
+      </div>
+
+      <!-- FAKE NOTE -->
+      <div class="note-box">
+        <label for="fakeNote">Agar tu yaha hoti, main tujhe kya bolta? 💭</label>
+        <textarea id="fakeNote" placeholder="Jo dil me hai woh likh ke soch… jaise main directly tujhe bol raha hoon."></textarea>
+        <div class="btn-row" style="justify-content: flex-start; margin-top: 0.6rem;">
+          <button class="btn btn-soft" type="button" onclick="saveNote()">
+            Save in my heart 💗
+          </button>
+        </div>
+        <p class="mini-note" id="noteMsg">
+          Ye bas cute feature hai, real database nahi. But jo bhi tu imagine karegi, main maan lunga ki maine sun liya. 🙂
+        </p>
+      </div>
+
+      <!-- FINAL -->
+      <div class="final">
+        <h3 class="final-title">Once again, Happy Birthday Ishu 💗</h3>
+        <p class="final-line">
+          I hope aaj tu genuinely feel kare ki <strong>you are loved, important and unforgettable</strong>.
+        </p>
+        <p class="final-line">
+          Chahe life kitni bhi busy ho jaaye, ye page hamesha yaad dilaayega:
+          ek din tha jo sirf tere naam tha. 🌸
+        </p>
+        <div class="emoji-row">
+          🎂💗✨🌸🫶
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Made with <span>too much pyaar</span> for Ishika (a.k.a. Ishu) — by your Bestii. 💌
+  </footer>
+
+  <script>
+    // Floating hearts
+    function createHeart() {
+      var heart = document.createElement("div");
+      heart.className = "heart";
+      var size = Math.random() * 12 + 10;
+      heart.style.width = size + "px";
+      heart.style.height = size + "px";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = 7 + Math.random() * 4 + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(function () {
+        heart.remove();
+      }, 11000);
+    }
+
+    for (var i = 0; i < 20; i++) {
+      setTimeout(createHeart, i * 300);
+    }
+    setInterval(createHeart, 2000);
+
+    // Scroll to message section
+    function scrollToMessage() {
+      var el = document.getElementById("messageSection");
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    // Confetti
+    function launchConfetti() {
+      var total = 100;
+      for (var i = 0; i < total; i++) {
+        var c = document.createElement("div");
+        c.className = "confetti";
+        c.style.left = Math.random() * 100 + "vw";
+        c.style.animationDelay = Math.random() * 0.6 + "s";
+        document.body.appendChild(c);
+        setTimeout(
+          (function (conf) {
+            return function () {
+              conf.remove();
+            };
+          })(c),
+          2500
+        );
+      }
+    }
+
+    var confettiBtn = document.getElementById("confettiBtn");
+    if (confettiBtn) {
+      confettiBtn.addEventListener("click", launchConfetti);
+    }
+
+    // Fake note
+    function saveNote() {
+      var txt = document.getElementById("fakeNote").value.trim();
+      var msg = document.getElementById("noteMsg");
+      if (!txt) {
+        msg.textContent = "Kuch to likh na… jo dil me hai woh hi sabse special hota hai. 💗";
+        return;
+      }
+      msg.textContent = "Done. Real server pe nahi, seedha mere dil me save ho gaya. 🫶";
+    }
+  </script>
+</body>
+  </html>
